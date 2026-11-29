@@ -68,6 +68,7 @@ outcomes-impact/
 │   ├── study_therapeutic_area.png    Studies and participants per therapeutic area (two-panel)
 │   ├── country_maps_AB.png       Two-panel country map (A studies, B requests)
 │   ├── country_bars.png          Country bar chart: top 10 Non-LMIC and top 10 LMIC per panel (A studies, B requests)
+│   ├── *.svg                     Vector (SVG) versions of the four figures above, for journal production
 │   ├── country_maps_AB_studies_data.csv   Panel A data: country, ISO3, World Bank class (FY2027), LMIC, studies with a site
 │   ├── country_maps_AB_requests_data.csv  Panel B data: country, ISO3, World Bank class (FY2027), LMIC, total approved requests
 │   ├── Supplemental_Table_3_policy_citations.csv             Overton policy citations (Supplemental Table 3)
@@ -117,6 +118,12 @@ This reads `data/requests.rds`, `data/public_disclosures.rds`, and
 studies-by-therapeutic-area figure, and Supplemental Table 3, and writes them to
 `figures/`. A reference copy of the expected manuscript figure is
 committed at `figures/manuscript_figure.png`.
+
+Each figure script also writes a vector SVG copy next to its PNG
+(`manuscript_figure.svg`, `study_therapeutic_area.svg`, `country_maps_AB.svg`,
+`country_bars.svg`). The SVGs are written with the `svglite` device, so text
+and line art stay editable in Illustrator or Inkscape for final labeling and
+PDF export, as requested by the journal.
 
 The trials-per-request and contributors-per-request breakdowns are panels C and
 D of that manuscript figure. The country reference table and the two-panel

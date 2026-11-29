@@ -32,6 +32,7 @@ These packages are pinned in `renv.lock` at the versions used for the paper.
 | patchwork   | 1.3.2        | Combining plots |
 | cowplot     | 1.2.0        | Plot-grid layout for the multi-panel figures |
 | here        | 1.0.2        | Project-root-relative file paths |
+| svglite     | 2.2.2        | SVG (vector) figure output with editable text, used by `ggsave()` for `.svg` files |
 | knitr       | 1.51         | R Markdown chunk engine |
 | rmarkdown   | 2.30         | Rendering the .Rmd figure file |
 
@@ -40,7 +41,7 @@ Quick manual install:
 ```r
 install.packages(c(
   "tidyverse", "ggplot2", "dplyr", "tidyr", "stringr", "forcats", "lubridate",
-  "readr", "scales", "patchwork", "cowplot", "here", "knitr", "rmarkdown"
+  "readr", "scales", "patchwork", "cowplot", "here", "svglite", "knitr", "rmarkdown"
 ))
 ```
 
