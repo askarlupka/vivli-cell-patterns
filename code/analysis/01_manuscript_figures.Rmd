@@ -317,6 +317,15 @@ ggsave2(plot = combined,
         height= 8,
         bg='transparent')
 
+# Vector version for the journal (text and line art stay editable). Same size as
+# the PNG; the .svg extension makes ggsave2 use the svglite device.
+ggsave2(plot = combined,
+                   filename = here::here("figures/manuscript_figure.svg"),
+        scale =2,
+        width = 8.5,
+        height= 8,
+        bg='transparent')
+
 # Save each panel's underlying data alongside manuscript_figure.png (A-F match the
 # panels). Panel B keeps the full, unlumped therapeutic-area table (all areas),
 # even though the figure shows only the top 10 plus a combined "Other" bar.
@@ -385,6 +394,9 @@ ggsave2(plot = study_figure,
         scale = 1.3, width = 11, height = 6, bg = "transparent")
 ggsave2(plot = study_figure,
         filename = here::here("figures/study_therapeutic_area.png"),
+        scale = 1.1, width = 11, height = 6, bg = "transparent")
+ggsave2(plot = study_figure,
+        filename = here::here("figures/study_therapeutic_area.svg"),
         scale = 1.1, width = 11, height = 6, bg = "transparent")
 
 study_figure

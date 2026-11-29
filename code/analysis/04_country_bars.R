@@ -75,5 +75,9 @@ country_bars <- cowplot::plot_grid(pA_country, pB_country, labels = c("A", "B"),
 ggsave2(plot = country_bars,
         filename = here::here("figures/country_bars.png"),
         width = 13, height = 7.5, dpi = 300, bg = "transparent")
+# Vector version for the journal (svglite device, chosen from the .svg extension)
+ggsave2(plot = country_bars,
+        filename = here::here("figures/country_bars.svg"),
+        width = 13, height = 7.5, bg = "transparent")
 
 cat("wrote figures/country_bars.png (top 10 Non-LMIC and top 10 LMIC per panel)\n")

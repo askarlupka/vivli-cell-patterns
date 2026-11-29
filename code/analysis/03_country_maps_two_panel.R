@@ -137,3 +137,7 @@ combined <- plot_grid(pA, pB, labels = c("A", "B"), ncol = 1, label_size = 18)
 ggsave(here::here("figures/country_maps_AB.png"), combined,
        width = 11, height = 12.5, dpi = 150, bg = "white")
 cat("wrote figures/country_maps_AB.png\n")
+# Vector version for the journal (svglite device, chosen from the .svg extension)
+ggsave(here::here("figures/country_maps_AB.svg"), combined,
+       width = 11, height = 12.5, bg = "white")
+cat("wrote figures/country_maps_AB.svg\n")
